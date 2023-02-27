@@ -1,0 +1,1 @@
+General Sygma technical documentation page
