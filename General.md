@@ -1,8 +1,5 @@
 # Sygma Documentation
 
-## Architecture
-WIP
-
 ## Fees
 
 Sygma allows granular control of handling fees for each resource. Even though specific implementations differ based on chain architecture, general functionality is the same. The concept is that each resource is assigned a fee strategy for every potential destination domain, with this mapping also outlining all potential bridging routes for a given resource.
